@@ -1,0 +1,233 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  box-sizing: border-box;
+
+  font-family: 'Courier New', Courier, monospace;
+}
+
+:root{
+
+    --card-spacing: 10%;
+
+    --site-background-color: #f7f7f2;
+    --site-beige-color: #e4e6c3;
+
+    --site-palm-color: #899878;
+    --site-light-palm-color: #CCD3C5;
+    --site-carbon-color: #222725;
+
+    --site-blackish-color: #121113;
+
+/* ---------------------contact--------------------- */
+
+    --bright-primary-color: #C3B09A;
+    --dark-primary-color: #927054;
+
+    --bright-secondary-color: #B4B4B1;
+    --dark-secondary-color: #868380;
+
+    --accent-color: #AD794F;
+    --title: #865934;
+
+/* ---------------------DEV--------------------- */
+
+
+
+/* ---------------------BASKET--------------------- */
+
+    --fiba-white: white;
+    --fiba-gray: #535051;
+    --fiba-black: rgb(17, 17, 17);
+
+    --fiba-red: #B7151A;
+    --fiba-green: #03A752;
+    --fiba-blue: #08335B;
+    --fiba-yellow: #F4AD0B;
+
+}
+
+body {
+    background-color: var(--site-background-color);
+}
+
+nav {
+
+    background-color: var(--site-carbon-color);
+
+    height: auto;
+
+    padding: 2em;
+    margin-bottom: 3px;
+}
+
+.shelf{
+    width: 100%;
+    background-color: var(--site-palm-color);
+
+    text-align: center;
+
+    padding: 20px;
+}
+
+
+
+.cards{
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    gap: var(--card-spacing);
+
+    padding: 5%;
+}
+
+
+.card {
+
+    margin: auto;
+    margin-bottom: var(--card-spacing);
+
+    .card-title {
+
+        background-color: var(--site-light-palm-color);
+
+        text-align: center;
+
+        margin-bottom: 0;
+
+        padding: 1em;
+        margin-left: 10%;
+        margin-right: 10%;
+
+        border-radius: 3em 3em 0em 0em ;
+
+        transition: ease;
+        transition-duration: 400ms;
+    }
+
+    .card-title:hover {
+        background-color: var(--site-palm-color);
+
+        cursor: pointer;
+
+        transition: ease;
+        transition-duration: 400ms;
+    }
+    
+    .card-content {
+        width: 85mm;
+        height: 55mm;
+
+        padding: 5mm;
+
+        background-color: white;
+
+        box-shadow: 5px 5px 18px -2px #000000;
+
+        display: flex;
+    }
+
+
+}
+
+.signatures {
+
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+
+    gap: var(--card-spacing);
+
+    padding: 5%;
+
+}
+
+.signature {
+
+    margin: auto;
+    margin-bottom: var(--card-spacing);
+
+    .signature-title{
+
+        background-color: var(--site-light-palm-color);
+
+        text-align: center;
+
+        margin-bottom: 0;
+
+        padding: 1em;
+
+        margin-left: 10%;
+        margin-right: 10%;
+
+        border-radius: 3em 3em 0em 0em ;
+
+        transition: ease;
+        transition-duration: 400ms;
+    }
+
+    .signature-title:hover {
+        background-color: var(--site-palm-color);
+
+        cursor: pointer;
+
+        transition: ease;
+        transition-duration: 400ms;
+    }
+
+    .signature-content{
+        width: 150mm;
+        height: 55mm;
+
+        padding: 5mm;
+
+        background-color: white;
+
+        box-shadow: 5px 5px 18px -2px #000000;
+
+        display: flex;
+    }
+
+}
+
+
+.contact{
+    /* background-color: var(--accent-color); */
+
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.dev{
+    /* background-color: var(--dark-secondary-color); */
+
+    font-family: 'Ubuntu';
+}
+
+.basket{
+    /* background-color: var(--fiba-gray); */
+
+    font-family: 'Encode Sans Condensed';
+}
+
+
+footer{
+
+    background-color: var(--site-carbon-color);
+
+    padding: 10px;
+    
+    left: 0;
+    bottom: 0;
+    width: 100%;
+
+    img{
+        width: 20px;
+        
+        vertical-align: bottom;
+    }
+}

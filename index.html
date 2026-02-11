@@ -1,0 +1,96 @@
+<!-- 
+   Template by Clément HERVOUET
+   Licensed under MIT License - see LICENSE file
+-->
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <link rel="shortcut icon" href="/static/icons/id-badge-2.svg" type="image/x-icon">
+    <meta charset="UTF-8">
+    <!------------- fonts ------------->
+    <!-- Encode Sans Condensed -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Ubuntu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@100;200;300;400;500;600;700;800;900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    <!--------------------------------->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- todo  add meta -->
+    <title>Clément HERVOUET</title>
+    	
+    <script src="/script/script.js"></script>
+
+</head>
+<body>
+
+    <nav>Bibliothèque de signatures de <b>Clément HERVOUET</b></nav>
+
+    <div class="shelf">Cartes de visite</div>
+
+    <div class="cards">
+
+        <div class="card contact">
+            <div class="card-title" onclick="doCapture('c-contact')">Title</div>
+            <div class="card-content contact" id="c-contact">
+                This is the content text
+            </div>
+        </div>
+
+        <div class="card dev">
+            <div class="card-title" onclick="doCapture('c-dev')">Title</div>
+            <div class="card-content dev" id="c-dev">
+                This is the content text
+            </div>
+        </div>
+
+        <div class="card basket">
+            <div class="card-title" onclick="doCapture('c-basket')">Title</div>
+            <div class="card-content basket" id="c-basket">
+                This is the content text
+            </div>
+        </div>
+
+    </div>
+
+    <div class="shelf">Signatures</div>
+
+    <div class="signatures">
+
+        <div class="signature contact">
+            <div class="signature-title" onclick="doCapture('s-contact')">Title</div>
+            <div class="signature-content" id="s-contact">
+                This is the content text
+            </div>
+        </div>
+
+        <div class="signature dev">
+            <div class="signature-title" onclick="doCapture('s-dev')">Title</div>
+            <div class="signature-content" id="s-dev">
+                This is the content text
+            </div>
+        </div>
+
+        <div class="signature basket">
+            <div class="signature-title" onclick="doCapture('s-basket')">Title</div>
+            <div class="signature-content" id="s-basket">
+                This is the content text
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="not-printable">
+        <i>
+        <p>©2026 Clément HERVOUET</p>
+        <p><i>Vous souhaitez un rendu similaire? Libre à vous d'utiliser ce <a href="https://github.com/clement-hervouet/card">projet GitHub</a> - sous license MIT</i></p>
+        <p>Fait avec le <img src="/static/icons/heart.svg"> et sans IA <img src="/static/icons/robot-off.svg"></p>
+        </i>
+    </footer>
+
+</body>
+</html>
